@@ -1,128 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Harsh — Portfolio</title>
-<link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<title>Harsh Chaudhari – Cyber &amp; Digital Science</title>
+<meta name="claude:search" content="Personal portfolio website of Harsh Chaudhari, a Cyber and Digital Science student in Nashik. Visitors read about him and browse projects such as a face and OTP two-factor login app, a 2FA risk-scoring mini project and a mess management app. Dark developer portfolio with indigo accents and Orbitron headings.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&family=Inter:wght@400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<nav><div class="wrap">
+  <a class="logo" href="#home">HARSH<span>.</span>C</a>
+  <div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a class="keep" href="#contact">Contact</a></div>
+</div></nav>
 
-  <nav class="nav">
-    <span class="nav-logo">portfolio</span>
-    <div class="nav-links">
-      <a href="#projects">projects</a>
-      <a href="#about">about</a>
-      <a href="#contact">contact</a>
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="badge"><i></i><span class="mono">Open to opportunities</span></div>
+  <h1>Hi, I’m <em>Harsh Chaudhari</em><br>I build secure, useful software.</h1>
+  <p class="lead">Cyber &amp; Digital Science student from Nashik, working on authentication, risk scoring and practical web apps.</p>
+  <div class="row"><a class="btn" href="#projects">View Projects</a><a class="btn ghost" href="#contact">Hire Me</a></div>
+</div></section>
+
+<section id="about"><div class="wrap reveal">
+  <p class="mono">// about</p>
+  <h2>About me</h2>
+  <div class="about" style="margin-top:24px">
+    <div>
+      <p style="margin-top:0">I’m a second-year student in Cyber &amp; Digital Science. I like turning security ideas into working apps, from face and OTP based logins to tools that make everyday management simpler.</p>
+      <p>I learn by building: each project starts with a real problem, then grows into something I can ship and explain.</p>
+      <div class="skills"><span>Python</span><span>Flask</span><span>Cybersecurity</span><span>Face recognition</span><span>Web apps</span><span>Git &amp; GitHub</span></div>
     </div>
-  </nav>
+    <ul class="facts card" style="padding:8px 24px">
+      <li><span>Name</span><span>Harsh Chaudhari</span></li>
+      <li><span>Studying</span><span>S.Y. Cyber &amp; Digital Science</span></li>
+      <li><span>Based in</span><span>Nashik, India</span></li>
+      <li style="border:0"><span>Focus</span><span>Authentication &amp; web apps</span></li>
+    </ul>
+  </div>
+</div></section>
 
-  <!-- HERO: a mock terminal replaying the actual login log from the project -->
-  <header class="hero">
-    <div class="hero-text">
-      <p class="eyebrow"> -- student developer --</p>
-      <h1>Harsh</h1>
-      <p class="tagline">I build systems that ask "are you really you?" — and mean it.</p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">See my work</a>
-        <a href="#contact" class="btn btn-ghost">Get in touch</a>
-      </div>
-    </div>
-
-    <div class="terminal" id="terminal">
-      <div class="terminal-bar">
-        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-        <span class="terminal-title">main_server.py — login attempt</span>
-      </div>
-      <pre class="terminal-body" id="terminal-body"></pre>
-    </div>
-  </header>
-
-  <!-- PROJECTS -->
-  <section class="section" id="projects">
-    <h2 class="section-title">Projects</h2>
-
-    <article class="project-card featured">
-      <div class="project-info">
-        <span class="project-tag">flagship build</span>
-        <h3>Face ID + 2FA Login System</h3>
-        <p>
-          A three-factor login system combining a password, a TOTP
-          authenticator code, and live webcam face recognition — each
-          person gets their own isolated credentials, so one user's
-          code or face can never unlock another user's account.
-        </p>
-        <ul class="tech-tags">
-          <li>Python</li>
-          <li>Flask</li>
-          <li>OpenCV (LBPH)</li>
-          <li>pyotp</li>
-          <li>Werkzeug security</li>
-        </ul>
-        <ul class="feature-list">
-          <li>Per-user TOTP secrets + QR provisioning</li>
-          <li>Per-user trained face models, never cross-compared</li>
-          <li>One-time recovery codes for lost-device fallback</li>
-          <li>Failed-attempt lockout + CSV audit logging</li>
-          <li>Admin panel for account oversight</li>
-        </ul>
-        <div class="project-links">
-          <a href="https://github.com/harshc02/2fa" class="btn btn-small">View Code</a>
-          <a href="#" class="btn btn-small btn-ghost">Watch Demo Video</a>
-        </div>
-      </div>
-      <div class="project-visual">
-        <!-- Replace this with an actual screenshot or GIF of your app running -->
-        <div class="visual-placeholder">
-          <p>Drop a screenshot or screen-recording GIF of your login flow here</p>
-        </div>
-      </div>
+<section id="projects"><div class="wrap reveal">
+  <p class="mono">// work</p>
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="card">
+      <p class="mono" style="margin:0 0 8px">Security · Web</p>
+      <h3>Face + OTP 2FA Login</h3>
+      <p>A Flask app that combines face recognition, a one-time password and a regular password into one layered login.</p>
+      <div class="tags"><span class="tag">Flask</span><span class="tag">Face recognition</span><span class="tag">OTP</span></div>
     </article>
-
-    <!-- Duplicate this block for each additional project -->
-    <article class="project-card">
-      <div class="project-info">
-        <h3>Another Project</h3>
-        <p>Short description of what it does and why you built it.</p>
-        <ul class="tech-tags">
-          <li>Tech</li>
-          <li>Stack</li>
-        </ul>
-        <div class="project-links">
-          <a href="#" class="btn btn-small">View Code</a>
-        </div>
-      </div>
+    <article class="card">
+      <p class="mono" style="margin:0 0 8px">Academic · Security</p>
+      <h3>2FA with Risk Scoring</h3>
+      <p>A Sem-III mini project for SPPU that scores each login attempt’s risk to decide how strict the second factor should be.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">2FA</span><span class="tag">Risk scoring</span></div>
     </article>
+    <article class="card">
+      <p class="mono" style="margin:0 0 8px">Idea · Management</p>
+      <h3>Mess Management App</h3>
+      <p>An admin-only app to track members, plans, plates left, expiry and payment mode, with QR self-registration.</p>
+      <div class="tags"><span class="tag">Admin dashboard</span><span class="tag">QR</span><span class="tag">Tracking</span></div>
+    </article>
+  </div>
+</div></section>
 
-  </section>
+<section id="contact"><div class="wrap reveal">
+  <div class="cta">
+    <p class="mono">// contact</p>
+    <h2>Let’s build something</h2>
+    <p>Have a project, internship or idea in mind? I’d love to hear about it.</p>
+    <div class="row"><a class="btn" href="#home">Back to top</a><a class="btn ghost" href="#projects">See projects</a></div>
+  </div>
+</div></section>
+</main>
 
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <h2 class="section-title">About</h2>
-    <p class="about-text">
-      Write a few sentences about who you are, what you're studying, and
-      what kind of problems you like solving. Keep it plain and specific
-      — a sentence like "I like making systems more secure without
-      making them harder to use" says more than a list of adjectives.
-    </p>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section" id="contact">
-    <h2 class="section-title">Contact</h2>
-    <div class="contact-links">
-      <a href="mailto:hc156456@gmail.com">@gmail.com</a>
-      <a href="https://github.com/harshc02">GitHub</a>
-      <a href="https://linkedin.com/in/yourusername">LinkedIn</a>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <p>&copy; <span id="year"></span> Harsh Chaudhari. Built from scratch, no template.</p>
-  </footer>
+<footer><div class="wrap">© 2026 Harsh Chaudhari. Styled with the Harsh Chaudhari Design System.</div></footer>
 
 <script src="script.js"></script>
 </body>
